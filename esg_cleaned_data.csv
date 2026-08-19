@@ -1,0 +1,126 @@
+Identifier,Company_Name,Country,Market_Cap_Bn,ESG_Score,ROA,ROE,Economic_Sector,Total_Assets_Bn,Total_Debt_Bn,Revenue_Bn,Net_Income_Bn
+DSCV.L,discoverIE Group plc,United Kingdom,1.08,43.52,0.057,0.125,Technology,0.92,0.32,0.59,0.04
+ABF.L,Associated British Foods PLC,United Kingdom,19.4,69.09,0.066,0.114,Consumer Non-Cyclicals,26.15,4.63,25.33,1.28
+BAB.L,Babcock International Group PLC,United Kingdom,8.02,52.93,0.052,0.326,Industrials,5.2,1.45,6.86,0.28
+BARC.L,Barclays PLC,United Kingdom,94.68,84.07,0.005,0.092,Financials,2080.44,376.49,39.75,9.63
+BTRW.L,Barratt Redrow PLC,United Kingdom,6.07,66.51,0.043,0.063,Consumer Cyclicals,15.84,0.35,7.6,0.23
+BATS.L,British American Tobacco P.l.c,United Kingdom,121.15,89.66,0.068,0.165,Consumer Non-Cyclicals,147.25,46.99,34.88,8.2
+BW Y.L,Bellway PLC,United Kingdom,3.26,66.62,0.041,0.06,Consumer Cyclicals,6.86,0.2,3.71,0.21
+BALF.L,Balfour Beatty PLC,United Kingdom,5.97,67.54,0.041,0.287,Industrials,8.21,1.37,14.44,0.36
+BOY.L,Bodycote PLC,United Kingdom,2.09,50.62,0.074,0.12,Industrials,1.42,0.26,0.98,0.07
+BAES.L,BAE Systems PLC,United Kingdom,91.98,59.59,0.059,0.193,Industrials,50.76,12.21,41.37,2.9
+BP.L,BP PLC,United Kingdom,112.55,83.04,0.027,0.133,Energy,278.53,72.53,192.55,1.45
+BT.L,BT Group PLC,United Kingdom,26.25,68.4,0.035,0.141,Technology,66.08,30.51,26.38,1.7
+BNZL.L,Bunzl plc,United Kingdom,12.06,54.33,0.064,0.209,Industrials,11.55,3.88,15.88,0.62
+CHG.L,Chemring Group PLC,United Kingdom,2.32,48.56,0.069,0.145,Industrials,1.14,0.21,0.66,0.07
+CKN.L,Clarkson PLC,United Kingdom,2.05,41.34,0.074,0.137,Industrials,1.32,0.08,0.85,0.09
+AV.L,Aviva PLC,United Kingdom,28.53,67.65,0.005,0.197,Financials,532.59,9.76,40.96,1.42
+CPG.L,Compass Group PLC,United Kingdom,56.08,75.14,0.088,0.309,Consumer Cyclicals,26.72,6.99,46.13,1.88
+CRDA.L,Croda International PLC,United Kingdom,6.16,73.47,0.059,0.091,Basic Materials,4.6,0.94,2.29,0.09
+DPLM.L,Diploma PLC,United Kingdom,13.46,42.67,0.132,0.251,Industrials,2.43,0.61,2.0,0.25
+RS1R.L,RS Group PLC,United Kingdom,4.59,75.05,0.068,0.131,Industrials,3.53,0.67,3.87,0.21
+GSK.L,GSK plc,United Kingdom,102.1,86.19,0.116,0.464,Healthcare,82.34,24.19,44.59,8.47
+ITV.L,ITV PLC,United Kingdom,3.63,73.95,0.075,0.177,Consumer Cyclicals,5.77,1.17,4.69,0.3
+GRG.L,Greggs PLC,United Kingdom,2.55,72.15,0.09,0.21,Consumer Cyclicals,2.0,0.63,2.87,0.16
+HLMA.L,Halma PLC,United Kingdom,19.3,61.85,0.124,0.212,Technology,4.91,1.23,3.46,0.49
+ELM.L,Elementis PLC,United Kingdom,1.41,74.86,0.067,0.116,Basic Materials,1.11,0.26,0.6,0.06
+HAYS.L,Hays PLC,United Kingdom,1.38,57.91,0.012,0.041,Industrials,2.43,0.42,8.86,-0.01
+MTO.L,Mitie Group PLC,United Kingdom,3.62,74.81,0.073,0.366,Industrials,3.36,0.74,7.54,0.12
+HILS.L,Hill & Smith PLC,United Kingdom,3.11,49.07,0.136,0.223,Basic Materials,1.03,0.16,1.17,0.11
+KGF.L,Kingfisher PLC,United Kingdom,7.18,69.83,0.036,0.067,Consumer Cyclicals,15.6,3.14,17.36,0.37
+LAND.L,Land Securities Group PLC,United Kingdom,7.12,86.53,0.033,0.058,Real Estate,15.26,6.02,1.15,0.39
+,,,,,,,,,,,
+NXT.L,Next PLC,United Kingdom,24.77,65.94,0.182,0.52,Consumer Cyclicals,6.73,2.41,9.2,1.23
+UU.L,United Utilities Group PLC,United Kingdom,14.35,76.1,0.042,0.276,Utilities,23.97,15.63,3.5,0.78
+OXIG.L,Oxford Instruments PLC,United Kingdom,2.17,61.17,0.094,0.152,Industrials,0.73,0.06,0.57,0.06
+PSON.L,Pearson PLC,United Kingdom,9.68,73.81,0.063,0.109,Consumer Cyclicals,8.7,2.0,4.82,0.45
+VOD.L,Vodafone Group PLC,United Kingdom,37.3,80.31,0.022,0.056,Technology,150.08,61.78,47.49,0.07
+REL.L,Relx PLC,United Kingdom,60.03,83.51,0.158,0.807,Technology,19.88,9.9,13.06,2.8
+RTO.L,Rentokil Initial PLC,United Kingdom,12.28,70.24,0.052,0.134,Industrials,14.43,6.07,6.91,0.28
+RR.L,Rolls-Royce Holdings PLC,United Kingdom,173.83,80.05,0.067,2.742,Industrials,51.35,5.76,27.04,7.86
+ROR.L,Rotork PLC,United Kingdom,5.37,74.15,0.178,0.242,Industrials,1.1,0.06,1.04,0.16
+NWG.L,NatWest Group PLC,United Kingdom,76.81,80.45,0.008,0.132,Financials,962.71,153.11,22.6,7.86
+RIO.L,Rio Tinto PLC,United Kingdom,172.97,82.55,0.094,0.186,Basic Materials,128.1,23.52,57.64,8.77
+SGE.L,Sage Group PLC,United Kingdom,12.46,58.37,0.115,0.467,Technology,4.99,2.06,3.28,0.5
+SRP.L,Serco Group PLC,United Kingdom,3.65,67.44,0.064,0.204,Industrials,3.77,1.21,6.39,0.16
+MGNS.L,Morgan Sindall Group PLC,United Kingdom,2.95,82.59,0.076,0.249,Industrials,3.3,0.18,6.8,0.24
+SGRO.L,SEGRO PLC,United Kingdom,17.5,74.69,0.028,0.041,Real Estate,24.5,6.67,0.91,0.6
+SN.L,Smith & Nephew PLC,United Kingdom,12.38,83.25,0.085,0.168,Healthcare,10.46,3.33,6.16,0.63
+SMIN.L,Smiths Group PLC,United Kingdom,10.57,54.83,0.099,0.192,Consumer Non-Cyclicals,5.3,0.9,3.94,0.36
+SPX.L,Spirax Group PLC,United Kingdom,7.19,50.93,0.082,0.18,Industrials,3.59,1.37,2.28,0.22
+TATE.L,Tate & Lyle PLC,United Kingdom,3.33,54.62,0.049,0.114,Consumer Non-Cyclicals,4.85,1.74,2.69,0.12
+TW.L,Taylor Wimpey PLC,United Kingdom,4.01,71.15,0.046,0.066,Consumer Cyclicals,8.17,0.17,5.13,0.14
+TSCO.L,Tesco PLC,United Kingdom,38.28,75.83,0.05,0.168,Consumer Non-Cyclicals,53.23,20.39,99.69,2.41
+TPK.L,Travis Perkins PLC,United Kingdom,1.86,55.12,0.017,0.035,Consumer Cyclicals,5.13,1.4,6.1,-0.24
+LLOY.L,Lloyds Banking Group PLC,United Kingdom,90.42,88.3,0.006,0.109,Financials,1271.94,177.86,23.54,6.41
+ULVR.L,Unilever PLC,United Kingdom,132.97,81.46,0.09,0.381,Consumer Non-Cyclicals,82.77,33.56,59.94,7.3
+PAFR.L,Pan African Resources PLC,United Kingdom,3.73,56.55,0.138,0.255,Basic Materials,1.0,0.2,0.54,0.14
+NVGS.N,Navigator Holdings Ltd.,United Kingdom,1.26,51.3,0.045,0.082,Energy,2.28,0.9,0.59,0.11
+KLR.L,Keller Group PLC,United Kingdom,3.08,53.18,0.084,0.246,Industrials,2.46,0.41,4.12,0.19
+FTI.N,TechnipFMC PLC,United Kingdom,29.52,66.28,0.103,0.318,Energy,10.12,0.43,9.93,0.97
+CTEC.L,ConvaTec Group PLC,United Kingdom,6.15,73.94,0.098,0.223,Healthcare,3.78,1.52,2.44,0.18
+WEIR.L,Weir Group PLC,United Kingdom,9.68,67.51,0.077,0.17,Industrials,6.12,2.38,3.43,0.33
+SHCS.L,Shaftesbury Capital PLC,United Kingdom,3.95,70.33,0.015,0.021,Real Estate,7.92,1.64,0.32,0.52
+VSVS.L,Vesuvius plc,United Kingdom,1.35,65.99,0.036,0.074,Industrials,3.25,0.86,2.41,0.09
+WPP.L,WPP PLC,United Kingdom,5.81,77.76,0.028,0.388,Consumer Cyclicals,32.44,2.56,18.27,-0.28
+CNH.N,CNH Industrial NV,United Kingdom,13.28,73.71,0.016,0.091,Industrials,42.75,26.76,18.1,0.44
+DOCS.L,Dr. Martens plc,United Kingdom,1.15,41.41,0.046,0.112,Consumer Cyclicals,1.16,0.52,1.02,0.03
+BYIT.L,Bytes Technology Group PLC,United Kingdom,1.27,60.24,0.117,0.606,Technology,0.64,0.0,0.3,0.07
+LYB.N,Lyondellbasell Industries N.v,United Kingdom,20.29,78.58,0.016,0.05,Basic Materials,34.0,12.94,30.15,-0.79
+EZJ.L,easyJet plc,United Kingdom,6.89,58.65,0.044,0.154,Industrials,15.47,3.85,13.31,0.66
+ITRK.L,Intertek Group PLC,United Kingdom,12.15,71.3,0.109,0.325,Industrials,5.07,2.2,4.58,0.49
+BBOXT.L,Tritax Big Box Reit PLC,United Kingdom,5.95,58.28,0.051,0.078,Real Estate,10.84,3.6,0.41,0.49
+PNR.N,Pentair PLC,United Kingdom,10.5,62.5,0.122,0.219,Industrials,6.87,1.64,4.18,0.65
+LSEG.L,London Stock Exchange Group PLC,United Kingdom,57.53,72.55,0.003,0.103,Financials,1073.39,15.8,12.11,2.03
+NG.L,National Grid PLC,United Kingdom,81.22,64.47,0.036,0.1,Utilities,143.17,62.65,23.7,4.19
+CCC.L,Computacenter PLC,United Kingdom,6.93,70.42,0.051,0.221,Technology,5.48,0.27,12.27,0.21
+FEVR.L,Fevertree Drinks PLC,United Kingdom,1.29,28.27,0.091,0.118,Consumer Non-Cyclicals,0.39,0.0,0.5,0.03
+FAN.L,Volution Group PLC,United Kingdom,1.81,55.21,0.127,0.254,Industrials,0.8,0.24,0.56,0.05
+AAL.L,Anglo American PLC,United Kingdom,64.56,73.52,0.01,0.031,Basic Materials,55.99,15.48,23.05,-0.87
+HBR.L,Harbour Energy PLC,United Kingdom,5.4,56.15,0.0,0.0,Energy,29.09,5.79,10.09,-0.18
+ANTO.L,Antofagasta PLC,United Kingdom,53.64,74.92,0.052,0.128,Basic Materials,26.42,7.08,8.62,1.96
+JET2.L,Jet2 PLC,United Kingdom,4.04,27.83,0.066,0.227,Industrials,8.97,1.71,10.02,0.54
+ICAG.L,International Consolidated Airlines Group SA,United Kingdom,26.22,77.16,0.077,0.486,Industrials,50.33,16.85,39.23,3.93
+SPI.L,Spire Healthcare Group PLC,United Kingdom,1.25,48.69,0.008,0.051,Healthcare,3.2,1.76,2.11,0.02
+BRSL.N,Brightstar Lottery PLC,United Kingdom,2.08,68.05,0.019,0.143,Consumer Cyclicals,9.16,4.2,2.51,0.13
+NVT.N,nVent Electric PLC,United Kingdom,27.7,43.38,0.081,0.158,Industrials,6.85,1.58,3.89,0.43
+ALLFG.AS,Allfunds Group PLC,United Kingdom,6.14,59.37,0.049,0.129,Technology,6.29,3.26,0.72,0.0
+TRST.L,Trustpilot Group PLC,United Kingdom,1.45,55.66,0.149,1.169,Technology,0.13,0.02,0.26,0.01
+EDV.TO,Endeavour Mining plc,United Kingdom,13.81,82.06,0.141,0.272,Basic Materials,5.61,0.69,4.23,0.89
+IMB.L,Imperial Brands PLC,United Kingdom,26.94,74.57,0.092,0.506,Consumer Non-Cyclicals,38.6,13.14,10.93,2.98
+JD.L,JD Sports Fashion PLC,United Kingdom,5.94,50.64,0.065,0.215,Consumer Cyclicals,13.4,4.99,17.16,0.64
+RKT.L,Reckitt Benckiser Group PLC,United Kingdom,44.06,79.72,0.095,0.333,Consumer Non-Cyclicals,33.77,11.26,18.97,4.32
+CVSG.L,CVS Group PLC,United Kingdom,1.19,52.78,0.083,0.205,Healthcare,0.96,0.33,0.9,0.03
+BRBY.L,Burberry Group PLC,United Kingdom,5.46,86.09,0.017,0.059,Consumer Cyclicals,4.1,2.04,3.24,0.03
+INF.L,Informa PLC,United Kingdom,15.46,80.01,0.056,0.12,Industrials,16.61,4.64,5.39,-0.2
+LIVN.OQ,LivaNova PLC,United Kingdom,4.45,51.4,0.084,0.17,Healthcare,2.61,0.38,1.39,-0.24
+PFD.L,Premier Foods PLC,United Kingdom,2.26,71.24,0.062,0.097,Consumer Non-Cyclicals,2.95,0.45,1.58,0.18
+AAF.L,Airtel Africa PLC,United Kingdom,15.91,61.91,0.063,0.289,Technology,13.96,6.41,6.42,0.81
+ADML.L,Admiral Group PLC,United Kingdom,15.83,52.67,0.088,0.53,Financials,12.16,2.53,6.88,1.0
+SSE.L,SSE PLC,United Kingdom,39.8,75.64,0.053,0.154,Utilities,46.74,13.61,13.69,1.75
+HWDN.L,Howden Joinery Group PLC,United Kingdom,6.04,55.05,0.117,0.231,Consumer Cyclicals,3.18,0.95,3.26,0.36
+KIE.L,Kier Group PLC,United Kingdom,1.48,65.99,0.027,0.184,Industrials,4.88,2.23,5.58,0.08
+CNA.L,Centrica PLC,United Kingdom,9.67,73.61,0.031,0.142,Utilities,20.77,3.78,30.11,-0.28
+KNOS.L,Kainos Group PLC,United Kingdom,1.44,51.68,0.184,0.418,Technology,0.36,0.01,0.58,0.06
+CCEP.OQ,Coca-Cola Europacific Partners PLC,United Kingdom,47.35,77.58,0.063,0.235,Consumer Non-Cyclicals,35.08,12.68,24.77,2.32
+SHEL.L,Shell PLC,United Kingdom,249.14,80.52,0.049,0.105,Energy,370.35,75.64,266.89,18.12
+SSPG.L,SSP Group PLC,United Kingdom,2.18,80.71,0.027,0.572,Consumer Cyclicals,4.6,2.88,4.85,-0.03
+JDW.L,J D Wetherspoon PLC,United Kingdom,1.16,54.69,0.03,0.151,Consumer Cyclicals,2.56,1.6,2.87,0.09
+AZN.L,AstraZeneca PLC,United Kingdom,245.1,89.88,0.137,0.335,Healthcare,114.07,29.62,58.74,10.24
+CLVT.N,Clarivate PLC,United Kingdom,1.19,55.76,0.042,0.094,Industrials,11.07,4.42,2.46,-0.2
+ENT.L,Entain PLC,United Kingdom,4.84,68.8,0.041,0.328,Consumer Cyclicals,12.66,5.33,7.02,-0.92
+MRON.L,Melrose Industries PLC,United Kingdom,8.3,71.63,0.055,0.144,Industrials,10.23,2.57,4.84,0.5
+HIK.L,Hikma Pharmaceuticals PLC,United Kingdom,4.66,72.23,0.093,0.205,Healthcare,5.67,1.6,3.35,0.41
+QQ.L,QinetiQ Group PLC,United Kingdom,3.92,61.9,0.094,0.286,Industrials,2.3,0.57,2.58,0.14
+HLN.L,Haleon PLC,United Kingdom,42.81,59.3,0.051,0.104,Healthcare,43.96,11.67,14.95,2.26
+SUBC.OL,Subsea 7 S.A.,United Kingdom,10.56,71.24,0.051,0.093,Energy,8.03,0.93,7.09,0.4
+VTYV.L,Vistry Group PLC,United Kingdom,1.13,48.09,0.031,0.059,Consumer Cyclicals,8.59,0.8,5.56,0.19
+TRNT.L,Trainline PLC,United Kingdom,1.18,50.24,0.142,0.398,Consumer Cyclicals,0.94,0.2,0.6,0.11
+EVRE.L,EVRAZ plc,United Kingdom,1.51,69.14,0.327,1.268,Basic Materials,9.85,3.62,13.49,3.52
+CPRI.N,Capri Holdings Ltd,United Kingdom,1.77,70.66,0.043,0.808,Consumer Cyclicals,3.23,0.36,3.47,0.08
+LMPL.L,LondonMetric Property PLC,United Kingdom,6.12,57.34,0.041,0.069,Real Estate,10.78,4.02,0.62,0.38
+QLT.L,Quilter PLC,United Kingdom,3.69,63.96,0.002,0.108,Financials,103.12,0.36,1.05,0.16
+UTG.L,Unite Group PLC,United Kingdom,3.65,76.99,0.036,0.049,Real Estate,8.49,1.79,0.58,0.13
+LIN.OQ,Linde PLC,United Kingdom,221.01,79.22,0.093,0.204,Basic Materials,86.82,27.2,33.99,6.91
+BIRK.N,Birkenstock Holding PLC,United Kingdom,6.76,31.74,0.07,0.129,Consumer Cyclicals,5.8,1.53,2.46,0.41
+ARM.OQ,ARM Holdings PLC,United Kingdom,290.36,49.62,0.192,0.25,Technology,10.7,0.03,4.92,0.9
